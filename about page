@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en                                   </head>      
+      <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>dolphins international</title>
+</head>
+<body>
+    <h1> about <us->DOLPHINS INTERNATIONAL</h1->
+        <img src="https://mir-s3-cdn-cf.behance.net/project_modules/1400/b6c11272083641.5bdb212e3c048.jpg" alt="dolphins" width="500" height="300">
+
+       
+        <h2> Our Biography <Section></Section>
+            <p>
+                <strong> was founded in 1944 by missionaries to provide high quality education for the girl child
+                </p>
+                <P>
+                    we teach girls to be upright and globally intelligent beings 
+                    our goal is to nurture every child to their potential
+                </p>
+                <!--Table-->
+                <h2>SCHOOL INFORMATION</h2>
+                    <table border="1">
+                    </tr>
+                    <th>year</th>
+                    <th>students enrolled</th>
+                    <th<major achievement<th>
+                    </tr>
+                    <td> 1944</td>
+                    <td>1000</td>
+                    <td>missionaries founded</td>
+                </tr>
+                <tr>
+                    <td>2005</td>
+                    <td>1500</td>
+                    <td>top academic performance</td>
+                </tr>
+            </table>
+            <body>
+        
+
+
+                     
